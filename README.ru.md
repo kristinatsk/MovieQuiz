@@ -43,7 +43,7 @@ MovieQuiz - это приложение с квизами о фильмах из
 
 - **Язык программирования:** Swift 5
 - **UI:** UIKit, Storyboard, Auto Layout
-- **Архитектура:** MVP (Model–View–Presenter)
+- **Архитектура:** MVP
 - **Работа с сетью:** REST API, IMDb API, URLSession, JSONDecoder
 - **Асинхронность:** GCD (DispatchQueue), completion handlers
 - **Хранение данных:** UserDefaults
