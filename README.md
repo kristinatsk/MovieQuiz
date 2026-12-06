@@ -44,7 +44,7 @@ The goal is to answer all 10 questions correctly in each round.
 
 - **Programming Language:** Swift 5
 - **UI:** UIKit, Storyboard, Auto Layout
-- **Architecture:** MVP (Model–View–Presenter)
+- **Architecture:** MVP
 - **Networking:** REST API, IMDb API, URLSession, JSONDecoder
 - **Concurrency:** GCD (DispatchQueue), completion handlers
 - **Data Persistence:** UserDefaults
